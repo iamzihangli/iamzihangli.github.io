@@ -15,7 +15,7 @@ I will be on the **2026--2027 academic job market**.
 
 - **Feb. 2027** --- Will give a talk in the Medical & Health Humanities Speaker Series at Auburn University.
 - **Dec. 2026** --- Job market paper, "Should an Eligibility Rule Decide a Child's Mental Health Treatment?", submitted to *Contemporary Economic Policy* ([manuscript](/papers/li-medicaid-chip-psychiatric-medication.pdf)).
-- **Nov. 2026** --- Will present at the Southern Economic Association meeting in Houston, TX.
+- **Nov. 2026** --- Presented at the Southern Economic Association meeting in Houston, TX.
 - **July 2026** --- Presented at [WEAI](https://weai.org/) in Denver, CO.
 - **June 2026** --- Presented job market paper at [ASHEcon](https://ashecon.org/) in Minneapolis, MN ([poster](/posters/ashecon-2026-poster.pdf)).
 - **Nov. 2025** --- Presented at the Southern Economic Association meeting in Tampa, FL.
